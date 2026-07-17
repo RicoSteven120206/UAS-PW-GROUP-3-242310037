@@ -1,0 +1,33 @@
+# Folder Database (JANGAN DI-COMMIT)
+data/
+
+# Node Modules
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+mobile/node_modules/
+
+# Environment Variables
+.env
+
+# Build Files
+.next/
+dist/
+build/
+.DS_Store
+
+# Node dependencies
+/frontend/node_modules/
+/backend/node_modules/
+
+# Python dependencies & ML Models
+**/__pycache__/
+*.pyc
+/backend-ml/venv/
+/backend-ml/env/
+/backend-ml/dataset/
+# /machine-learning/model.pkl  <-- Un-comment ini jika file model > 50MB
+
+# Environment variables & Docker logs
+.env
+*.log

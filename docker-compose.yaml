@@ -1,0 +1,27 @@
+services:
+  mysql-db:
+    image: mysql:8.0
+    container_name: apex-mysql
+    ports:
+      - "3330:3306"
+    environment:
+      MYSQL_ROOT_PASSWORD: apexpassword123
+      MYSQL_DATABASE: apex_studies_sql
+    volumes:
+      - ./data/mysql:/var/lib/mysql
+    networks:
+      - apex-network
+
+  mongo-db:
+    image: mongo:6.0
+    container_name: apex-mongo
+    ports:
+      - "27050:27017"
+    volumes:
+      - ./data/mongo:/data/db
+    networks:
+      - apex-network
+
+networks:
+  apex-network:
+    driver: bridge
